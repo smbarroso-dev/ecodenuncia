@@ -1,0 +1,4 @@
+<resources>
+    <!-- O visual real é definido em Compose (ui/theme/Theme.kt). -->
+    <style name="Theme.EcoDenuncia" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

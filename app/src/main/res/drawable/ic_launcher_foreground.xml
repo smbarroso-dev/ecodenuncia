@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Folha -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,34 C52,34 38,44 36,60 C35,67 37,72 40,75 L35,80 L38,83 L43,78 C47,80 52,80 57,78 C70,73 75,56 72,34 Z" />
+    <!-- Nervura -->
+    <path
+        android:pathData="M43,73 C50,62 58,52 66,42"
+        android:strokeWidth="2.5"
+        android:strokeColor="#2E7D32"
+        android:strokeLineCap="round" />
+</vector>

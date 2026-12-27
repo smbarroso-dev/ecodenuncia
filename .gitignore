@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Assinatura de release: nunca publique a chave nem as senhas
+keystore.properties
+*.jks
+*.keystore
+.kotlin/

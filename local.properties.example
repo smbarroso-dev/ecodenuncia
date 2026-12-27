@@ -1,0 +1,20 @@
+# ---------------------------------------------------------------------------
+# Copie as linhas abaixo para o arquivo local.properties (na raiz do projeto).
+# O Android Studio já cria esse arquivo com a linha sdk.dir=...
+# MANTENHA a linha sdk.dir e acrescente as chaves abaixo.
+# Depois de editar: File > Sync Project with Gradle Files.
+# ---------------------------------------------------------------------------
+
+# URL do "App da Web" da central de dados (Google Apps Script). Termina em /exec
+CENTRAL_URL=https://script.google.com/macros/s/COLE_O_CODIGO_AQUI/exec
+
+# Chave do app: aparece no "Registro de execução" da função configurar()
+# e também chega por e-mail na conta padrão.
+CENTRAL_CHAVE=COLE_A_CHAVE_AQUI
+
+# Responsável pelos dados (aparece no aviso de privacidade - LGPD)
+CONTROLADOR_NOME=Escola Exemplo - Projeto EcoDenúncia
+CONTATO_PRIVACIDADE=email.padrao@gmail.com
+
+# As chaves antigas (SMTP_USER, SMTP_PASSWORD, EMAIL_DESTINO, MAPS_API_KEY)
+# não são mais usadas e podem ser apagadas.
